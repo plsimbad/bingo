@@ -4,7 +4,7 @@ export function Back() {
   return (
     <>
       <div>
-        <NavLink to="/">Zurueck</NavLink>
+        <NavLink to="/">Back</NavLink>
       </div>
     </>
   );

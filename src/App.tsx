@@ -1,7 +1,7 @@
-import { Route, Router, Routes } from "react-router-dom";
+import { Route, Routes } from "react-router-dom";
 import "./index.css";
-import { Admin } from "./views/admin";
-import { Game } from "./views/game";
+import { Admin } from "./views/admin/admin";
+import { Game } from "./views/game/game";
 import { Start } from "./views/start";
 
 export function App() {
